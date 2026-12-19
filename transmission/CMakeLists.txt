@@ -1,0 +1,2 @@
+add_library(module_transmission STATIC transmission.cpp)
+target_link_libraries(module_transmission PUBLIC vehicle_types)
