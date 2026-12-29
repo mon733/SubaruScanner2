@@ -1,6 +1,6 @@
 # SubaruScanner
 
-Read-only diagnostics for a 2017 Crosstrek through an OpenPort (J2534) cable.
+Read-only diagnostics for a 2017 Crosstrek through a J2534 cable.
 
 ## Layers
 
@@ -23,7 +23,7 @@ J2534Transport  ->  GuardedTransport(ReadOnlyPolicy)  ->  DiagClient  ->  ui com
  (any ITransport)     the only gate for outgoing messages
 ```
 
-## Build (Windows, 32-bit: the OpenPort's J2534 DLL is 32-bit)
+## Build (Windows, 32-bit: the J2534 DLL is 32-bit)
 
     cmake -S . -B build -A Win32
     cmake --build build --config Release
@@ -58,7 +58,7 @@ channel, then the whole device, probing the engine after each).
   hex IDs and the old `rawx 753 75b ...` form still work. New command: `modules`.
 * `raw` now works for any module (it was `rawx`); the engine and CVT still reset a stuck cable and
   retry, other modules only report.
-* The "could not re-open" message says "adapter" instead of "OpenPort".
+* The "could not re-open" message says "adapter" instead of "J2534".
 * More standard OBD-II values (ambient temperature, control module voltage, run time, pedal and
   throttle positions, MIL and cleared-code counters), taken from the SAE J1979 entries Pelican
   lists for every model year, and a `pids` command that shows which ones the ECU really supports.
