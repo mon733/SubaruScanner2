@@ -1,3 +1,5 @@
+Work in progress... OBD-2 PIDs implemented. Working on bidirectional tests
+
 # SubaruScanner
 
 Read-only diagnostics for a 2017 Crosstrek through a J2534 cable.
