@@ -1,4 +1,6 @@
-Work in progress... OBD-2 PIDs implemented. Working on bidirectional tests
+Work in progress... OBD-2 PIDs implemented. Working on bidirectional tests. Authentication is tricky 
+
+Car: 2017 Crosstrek with TR580 CVT
 
 # SubaruScanner
 
